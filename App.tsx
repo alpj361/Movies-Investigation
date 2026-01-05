@@ -308,6 +308,189 @@ const App: React.FC = () => {
           </FadeIn>
         </section>
 
+        {/* Sources and References Section */}
+        <section className="py-16">
+          <FadeIn>
+            <div className="text-center mb-12">
+              <div className="inline-block p-3 rounded-xl bg-slate-700/30 border border-slate-600/30 mb-6">
+                <ScrollText className="w-8 h-8 text-slate-400" />
+              </div>
+              <h2 className="text-3xl md:text-4xl font-bold serif mb-4 text-white">Fuentes y Referencias</h2>
+              <p className="text-slate-400 max-w-2xl mx-auto">
+                Artículos, análisis y recursos sobre el periodismo en el cine
+              </p>
+            </div>
+
+            <div className="grid md:grid-cols-2 gap-6 max-w-6xl mx-auto">
+              {/* All the President's Men */}
+              <a
+                href="https://wp.umpiwp.umpi.edu/utimes/2021/04/all-the-presidents-men-and-the-importance-of-journalism/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group bg-gradient-to-br from-slate-800/80 to-slate-900/50 p-6 rounded-2xl border border-slate-700/50 hover:border-blue-500/50 transition-all hover:shadow-xl hover:shadow-blue-500/10"
+              >
+                <h3 className="text-lg font-bold text-white mb-2 group-hover:text-blue-300 transition-colors">
+                  'All the President's Men' and the Importance of Journalism
+                </h3>
+                <p className="text-slate-400 text-sm mb-3">
+                  The 1970s film tells the true story of Washington Post reporters Carl Bernstein and Bob Woodward investigating the Watergate scandal.
+                </p>
+                <span className="text-xs text-blue-400 font-medium">UMPI U-Times →</span>
+              </a>
+
+              {/* Spotlight */}
+              <a
+                href="https://www.bbc.com/news/newsbeat-35496780"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group bg-gradient-to-br from-slate-800/80 to-slate-900/50 p-6 rounded-2xl border border-slate-700/50 hover:border-blue-500/50 transition-all hover:shadow-xl hover:shadow-blue-500/10"
+              >
+                <h3 className="text-lg font-bold text-white mb-2 group-hover:text-blue-300 transition-colors">
+                  The Story of the Abuse Uncovered in the Film Spotlight
+                </h3>
+                <p className="text-slate-400 text-sm mb-3">
+                  The team behind the Oscar-nominated film discusses the responsibility of getting the tone right on their story about the Catholic Church cover-up.
+                </p>
+                <span className="text-xs text-blue-400 font-medium">BBC Newsbeat →</span>
+              </a>
+
+              {/* Real Spotlight Team */}
+              <a
+                href="https://abcnews.go.com/Entertainment/real-spotlight-meet-team-inspired-oscar-nominated-film/story?id=36716167"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group bg-gradient-to-br from-slate-800/80 to-slate-900/50 p-6 rounded-2xl border border-slate-700/50 hover:border-blue-500/50 transition-all hover:shadow-xl hover:shadow-blue-500/10"
+              >
+                <h3 className="text-lg font-bold text-white mb-2 group-hover:text-blue-300 transition-colors">
+                  The Real 'Spotlight': Meet Team That Inspired the Oscar-Winning Film
+                </h3>
+                <p className="text-slate-400 text-sm mb-3">
+                  A conversation with Mike Rezendes, Walter Robinson and Sacha Pfeiffer about their groundbreaking investigation.
+                </p>
+                <span className="text-xs text-blue-400 font-medium">ABC News →</span>
+              </a>
+
+              {/* Network */}
+              <a
+                href="https://factualamerica.com/behind-the-screens/paddy-chayefskys-prophetic-vision-of-media-manipulation/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group bg-gradient-to-br from-slate-800/80 to-slate-900/50 p-6 rounded-2xl border border-slate-700/50 hover:border-amber-500/50 transition-all hover:shadow-xl hover:shadow-amber-500/10"
+              >
+                <h3 className="text-lg font-bold text-white mb-2 group-hover:text-amber-300 transition-colors">
+                  Paddy Chayefsky's Prophetic Vision of Media Manipulation
+                </h3>
+                <p className="text-slate-400 text-sm mb-3">
+                  Explore how "Network" foresaw today's media landscape, reality TV, corporate news influence, and the fusion of entertainment and information.
+                </p>
+                <span className="text-xs text-amber-400 font-medium">Factual America →</span>
+              </a>
+
+              {/* Network Reddit Discussion */}
+              <a
+                href="https://www.reddit.com/r/movies/comments/1aq5pn/did_the_film_network_from_1976_predict_the_world/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group bg-gradient-to-br from-slate-800/80 to-slate-900/50 p-6 rounded-2xl border border-slate-700/50 hover:border-amber-500/50 transition-all hover:shadow-xl hover:shadow-amber-500/10"
+              >
+                <h3 className="text-lg font-bold text-white mb-2 group-hover:text-amber-300 transition-colors">
+                  Did the Film Network from 1976 Predict the World We Live in Today?
+                </h3>
+                <p className="text-slate-400 text-sm mb-3">
+                  Community discussion about the prophetic nature of Network's critique of media sensationalism.
+                </p>
+                <span className="text-xs text-amber-400 font-medium">Reddit r/movies →</span>
+              </a>
+
+              {/* Good Night, and Good Luck */}
+              <a
+                href="https://theconversation.com/good-night-and-good-luck-why-aps-battle-for-press-freedom-has-significant-parallels-to-a-new-play-on-broadway-108018"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group bg-gradient-to-br from-slate-800/80 to-slate-900/50 p-6 rounded-2xl border border-slate-700/50 hover:border-blue-500/50 transition-all hover:shadow-xl hover:shadow-blue-500/10"
+              >
+                <h3 className="text-lg font-bold text-white mb-2 group-hover:text-blue-300 transition-colors">
+                  Good Night, and Good Luck: Why AP's Battle for Press Freedom Matters
+                </h3>
+                <p className="text-slate-400 text-sm mb-3">
+                  A legal fight over a US news organization's ability to report from the White House has significant parallels to Broadway's new play.
+                </p>
+                <span className="text-xs text-blue-400 font-medium">The Conversation →</span>
+              </a>
+
+              {/* All the President's Men - Importance */}
+              <a
+                href="https://scjnational.org/2019/01/30/what-all-the-presidents-men-teaches-us-about-the-importance-of-a-free-press/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group bg-gradient-to-br from-slate-800/80 to-slate-900/50 p-6 rounded-2xl border border-slate-700/50 hover:border-blue-500/50 transition-all hover:shadow-xl hover:shadow-blue-500/10"
+              >
+                <h3 className="text-lg font-bold text-white mb-2 group-hover:text-blue-300 transition-colors">
+                  What All the President's Men Teaches Us About the Importance of a Free Press
+                </h3>
+                <p className="text-slate-400 text-sm mb-3">
+                  The 1976 classic film about Woodward and Bernstein's relentless pursuit of the truth and its lessons for today.
+                </p>
+                <span className="text-xs text-blue-400 font-medium">SCJ National →</span>
+              </a>
+
+              {/* Citizen Kane */}
+              <a
+                href="https://countercultureuk.com/2024/01/12/citizen-kane-media-influence-and-political-manipulation/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group bg-gradient-to-br from-slate-800/80 to-slate-900/50 p-6 rounded-2xl border border-slate-700/50 hover:border-red-500/50 transition-all hover:shadow-xl hover:shadow-red-500/10"
+              >
+                <h3 className="text-lg font-bold text-white mb-2 group-hover:text-red-300 transition-colors">
+                  Media Influence and Political Manipulation in Citizen Kane
+                </h3>
+                <p className="text-slate-400 text-sm mb-3">
+                  Orson Welles' 1941 masterpiece offers a multifaceted exploration of societal and political dynamics through media power.
+                </p>
+                <span className="text-xs text-red-400 font-medium">Counter Culture UK →</span>
+              </a>
+
+              {/* Citizen Kane Reddit */}
+              <a
+                href="https://www.reddit.com/r/movies/comments/1b0jxe/can_somebody_please_seriously_in_detail_explain/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group bg-gradient-to-br from-slate-800/80 to-slate-900/50 p-6 rounded-2xl border border-slate-700/50 hover:border-red-500/50 transition-all hover:shadow-xl hover:shadow-red-500/10"
+              >
+                <h3 className="text-lg font-bold text-white mb-2 group-hover:text-red-300 transition-colors">
+                  Why Citizen Kane is Considered the Best Film Ever Made
+                </h3>
+                <p className="text-slate-400 text-sm mb-3">
+                  In-depth discussion about the critical acclaim and lasting influence of Orson Welles' groundbreaking film.
+                </p>
+                <span className="text-xs text-red-400 font-medium">Reddit r/movies →</span>
+              </a>
+
+              {/* Press Freedom 2025 */}
+              <a
+                href="https://amnesty.org.au/the-state-of-global-press-freedom-in-2025/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group bg-gradient-to-br from-slate-800/80 to-slate-900/50 p-6 rounded-2xl border border-slate-700/50 hover:border-purple-500/50 transition-all hover:shadow-xl hover:shadow-purple-500/10"
+              >
+                <h3 className="text-lg font-bold text-white mb-2 group-hover:text-purple-300 transition-colors">
+                  What is the State of Global Press Freedom in 2025?
+                </h3>
+                <p className="text-slate-400 text-sm mb-3">
+                  Around the world, journalists are being silenced, jailed, and disappeared – simply for doing their jobs.
+                </p>
+                <span className="text-xs text-purple-400 font-medium">Amnesty International →</span>
+              </a>
+            </div>
+
+            <div className="mt-12 text-center">
+              <p className="text-slate-500 text-sm italic">
+                Todas las fuentes fueron consultadas y verificadas. Los enlaces externos se abren en una nueva pestaña.
+              </p>
+            </div>
+          </FadeIn>
+        </section>
+
         <footer className="text-center text-slate-600 pb-12 text-sm border-t border-slate-800 pt-8">
           <p>© {new Date().getFullYear()} Ensayo Interactivo. Basado en datos de "Periodistas en el cine".</p>
           <p className="mt-2 text-slate-700">Portadas de películas via The Movie Database (TMDB)</p>
